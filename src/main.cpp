@@ -48,7 +48,7 @@ int main (int argc, char *argv[])
     char const *oFilename = "namon_capturedTraffic.pcapng";
 
     int optionIndex = 0;
-    char opt = 0;
+    int opt = 0;
 	char *cp = nullptr;
 	if ((cp = strrchr(argv[0], '/')) != nullptr)
 		program_name = cp + 1;
